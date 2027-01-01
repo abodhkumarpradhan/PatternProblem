@@ -8,4 +8,5 @@ git commit -m "instruction"
 
 git remote -v
 git remote add origin httpskalink
+git pull --rebase origin master
 git push origin master
