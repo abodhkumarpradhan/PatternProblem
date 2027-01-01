@@ -1,0 +1,11 @@
+pwd
+cd dirname / cd ..
+ls / ls -a
+
+git init
+git add foldname /git add .
+git commit -m "instruction"
+
+git remote -v
+git remote add origin httpskalink
+git push origin master
